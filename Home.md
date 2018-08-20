@@ -1,4 +1,4 @@
-**Hot news Privacy policy **
+**Hot news Privacy policy**
 
 
 Hot News does not collect, store or transmit information about its users. We does not send your private informations to our servers. 
