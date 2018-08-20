@@ -1,4 +1,6 @@
 **Hot news Privacy policy **
+
+
 Hot News does not collect, store or transmit information about its users. We does not send your private informations to our servers. 
 **Attention:**
 as we mentioned we does not store your private information in our server, when you deleted your private information you could not recover it and it erased forever.
